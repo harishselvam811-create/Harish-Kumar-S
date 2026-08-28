@@ -1,0 +1,6 @@
+{
+  "name": "ApexStore - Full-Stack E-Commerce & Architecture Capstone",
+  "description": "Production-grade modular full-stack e-commerce catalog featuring client-side routing, optimized assets, Gemini AI advisor, inventory management, simulated checkout, and deployment architecture workbench.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
